@@ -1,0 +1,8 @@
+start_date: "2020-01-01"
+end_date: "2020-12-31"
+tickers:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - AMZN
+seed: 42
